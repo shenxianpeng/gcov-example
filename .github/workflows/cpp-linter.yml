@@ -18,7 +18,7 @@ jobs:
       pull-requests: write # let cpp-linter post a comment on the pull request
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-    - uses: cpp-linter/cpp-linter-action@c32c6e4d985df825782c47932a09537e8b3dce34 # v2.24.3
+    - uses: cpp-linter/cpp-linter-action@97a1ed58571970511a97a4de9201a5c62cdc63ce # v3.0.0
       id: linter
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
